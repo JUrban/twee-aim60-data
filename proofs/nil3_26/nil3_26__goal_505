@@ -1,0 +1,2 @@
+l(ld(X0,X1),X0,X2)	ld(m(X2,X0),m(X2,X1))
+k(ld(X0,X1),t(X2,X0))	k(rd(X1,X0),X2)
