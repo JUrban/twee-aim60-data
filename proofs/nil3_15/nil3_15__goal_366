@@ -1,1 +1,4 @@
+k(X0,m(X1,ld(X2,e)))	k(X0,m(X1,rd(e,X2)))
+k(X0,m(X1,ld(rd(e,X2),k(ld(X2,e),X3))))	k(X0,m(X1,rd(e,rd(m(X3,ld(X2,e)),X3))))
+k(X0,m(X1,ld(rd(m(X2,ld(X3,e)),X2),e)))	k(X0,m(X1,rd(e,rd(m(X2,ld(X3,e)),X2))))
 k(X0,m(X1,ld(rd(e,X2),k(ld(X2,e),X3))))	k(X0,m(X1,ld(rd(m(X3,ld(X2,e)),X3),e)))
