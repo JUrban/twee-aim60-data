@@ -1,0 +1,3 @@
+X0	ld(X1,m(X1,X0))
+ld(l(k(X0,X1),X2,X3),X4)	m(l(k(X1,X0),X2,X3),X4)
+X0	m(l(k(X1,X2),X3,X4),m(l(k(X2,X1),X3,X4),X0))
