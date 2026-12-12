@@ -1,0 +1,9 @@
+a(X0,e,X1)	e
+X0	m(X0,e)
+X0	ld(X1,m(X1,X0))
+a(X0,e,X1)	ld(X2,X2)
+X0	t(X0,k(X0,X1))
+a(X0,X1,k(X2,X3))	ld(l(k(X2,X3),X1,X0),k(X2,X3))
+k(X0,X1)	l(k(X0,X1),t(X1,X2),X3)
+k(X0,X1)	l(k(X0,X1),X1,X2)
+a(X0,X1,k(X2,X1))	a(X3,e,X4)
