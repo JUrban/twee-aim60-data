@@ -1,0 +1,3 @@
+rd(m(X0,t(X1,X2)),X0)	t(rd(m(X0,X1),X0),X2)
+ld(rd(m(X0,t(X1,X2)),X0),X1)	m(k(t(X2,X0),X1),k(X1,X0))
+ld(t(rd(m(X0,X1),X0),X2),X1)	m(k(t(X2,X0),X1),k(X1,X0))
