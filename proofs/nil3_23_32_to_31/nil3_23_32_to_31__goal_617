@@ -1,0 +1,8 @@
+k(X0,k(X1,X2))	k(X1,k(X2,X0))
+k(X0,k(X1,X2))	k(X2,k(X1,X0))
+k(X0,k(X1,X2))	k(X0,k(X2,X1))
+k(X0,k(X1,ld(X2,X3)))	k(X0,k(X1,ld(X3,X2)))
+k(X0,k(X1,ld(X2,X3)))	k(ld(X2,X3),k(X0,X1))
+k(ld(m(X0,X1),X2),X0)	k(ld(m(X1,X0),X2),X0)
+k(X0,k(X1,ld(X2,X3)))	k(X0,k(X1,ld(X2,m(X1,X3))))
+k(X0,k(X1,ld(X2,X3)))	k(X0,k(X1,ld(m(X2,X0),X3)))
