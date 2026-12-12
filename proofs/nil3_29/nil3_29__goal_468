@@ -1,3 +1,6 @@
+X0	ld(X1,m(X1,X0))
+e	m(k(X0,X1),k(X1,X0))
+k(X0,X1)	ld(k(X1,X0),e)
 k(X0,ld(X0,e))	k(X0,rd(e,X0))
-k(X0,ld(l(X0,X1,X2),e))	k(X0,rd(e,X0))
+k(ld(X0,e),X0)	k(ld(l(X0,X1,X2),e),X0)
 k(X0,ld(X0,e))	k(X0,ld(l(X0,X1,X2),e))
