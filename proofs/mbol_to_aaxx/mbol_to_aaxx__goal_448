@@ -1,1 +1,3 @@
+ld(l(X0,X1,X2),X0)	rd(X0,l(X0,X1,X2))
+m(ld(ld(X0,l(X1,X2,X3)),e),ld(X0,X1))	rd(X1,l(X1,X2,X3))
 ld(l(X0,X1,X2),X0)	m(ld(ld(X3,l(X0,X1,X2)),e),ld(X3,X0))
