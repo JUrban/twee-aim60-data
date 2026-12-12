@@ -1,0 +1,2 @@
+m(k(X0,X1),X0)	t(X0,X1)
+ld(rd(e,X0),k(X0,X1))	t(X0,X1)
