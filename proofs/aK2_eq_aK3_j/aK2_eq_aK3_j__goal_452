@@ -1,0 +1,2 @@
+k(ld(l(X0,X1,X2),e),X3)	l(k(ld(X0,e),X3),X1,X2)
+k(X0,X1)	k(X1,X0)
