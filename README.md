@@ -14,7 +14,7 @@ AIM60k repo). A goal is named `<original>__goal_<N>`.
 |---|---|---|
 | `proofs/<original>/<goal>` | the proof steps of each proven goal, as twee's `--print-hints` writes them | one step per line: `lhs<TAB>rhs`, variables `X0, X1, ...` |
 | `solved/UL_solved.tsv` | the production loop's solved goals | `goal<TAB>round<TAB>CPU seconds of the proving run` |
-| `runs/UL_r<k>_results.tsv.gz` | every twee run of round k (round 5 is the long online round, 15-19 Nov) | `goal<TAB>THM/NO<TAB>CPU s<TAB>HINTSTATS ...<TAB>level label<TAB>t=<wall s since start>[<TAB>c=<context hash>]` |
+| `runs/UL_r<k>_results.tsv.gz`, `runs/UL_r5_results_NN.tsv.gz` | every twee run of round k (round 5 is the online round, from 15 Nov on; since 12 Dec in parts of 100,000 rows each, part NN holding rows (NN-1)*100,000+1 on, so that an update changes only the last part) | `goal<TAB>THM/NO<TAB>CPU s<TAB>HINTSTATS ...<TAB>level label<TAB>t=<wall s since start>[<TAB>c=<context hash>]` |
 | `chains/chain_records*.tsv.gz` | proof dependencies: the proven goals each proof used as lemmas (for chain hints, sibchain.py) | `goal<TAB>source<TAB>used goals, comma-separated` |
 | `given/<original>.tar.xz` | rule logs: every rule twee added in a successful run, in order, labelled (training data of the rule models) | per goal: `label<TAB>index<TAB>lhs<TAB>rhs[<TAB>parent1<TAB>parent2]`; label 1 = in the proof, 0 = not, -1 = axiom |
 | `models/` | rm*.bin + .vocab: LightGBM rule models in twee's binary forest format (`--rule-model M --rule-vocab V`); rm4t is production's. gc1.pt: the hint generator (copy model). gnn2.pt: GNN v2 (offline only) | |
