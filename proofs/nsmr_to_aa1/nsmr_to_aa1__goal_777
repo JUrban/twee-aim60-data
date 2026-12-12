@@ -1,0 +1,5 @@
+m(k(X0,X1),X0)	t(X0,X1)
+ld(k(X0,X1),X2)	m(k(X1,X0),X2)
+ld(k(X0,X1),m(X1,X2))	m(t(X1,X0),X2)
+m(X0,k(X1,X2))	t(ld(k(X2,X1),X0),k(X1,X2))
+m(m(X0,X1),k(X0,X2))	t(m(t(X0,X2),X1),k(X0,X2))
