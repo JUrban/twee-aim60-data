@@ -1,3 +1,6 @@
+k(X0,ld(t(ld(X1,e),X2),e))	t(k(X0,X1),X2)
+rd(e,t(k(X0,X1),X2))	t(k(X1,X0),X2)
+ld(t(k(X0,X1),X2),e)	t(k(X1,X0),X2)
 ld(t(k(X0,X1),X2),e)	rd(e,t(k(X0,X1),X2))
-m(t(k(X0,X1),X2),r(rd(e,t(k(X0,X1),X2)),X3,X4))	t(m(k(X0,X1),r(k(X1,X0),X3,X4)),X2)
+m(t(k(X0,X1),X2),r(t(k(X1,X0),X2),X3,X4))	t(m(k(X0,X1),r(k(X1,X0),X3,X4)),X2)
 m(t(k(X0,X1),X2),r(ld(t(k(X0,X1),X2),e),X3,X4))	t(m(k(X0,X1),r(k(X1,X0),X3,X4)),X2)
