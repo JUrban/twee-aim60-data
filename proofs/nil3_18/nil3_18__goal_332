@@ -1,2 +1,4 @@
-ld(t(X0,X1),m(X0,X1))	t(X1,X0)
+X0	t(X0,X0)
+t(X0,t(X1,X2))	t(X0,t(t(X1,X0),X2))
+X0	t(X0,t(X0,X1))
 t(X0,X1)	t(X0,t(X1,X0))
