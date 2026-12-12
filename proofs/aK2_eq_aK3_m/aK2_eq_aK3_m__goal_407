@@ -1,0 +1,5 @@
+X0	m(X1,ld(X1,X0))
+ld(m(rd(X0,m(X1,m(X2,X3))),X4),m(X4,rd(X0,m(X1,m(X2,X3)))))	rd(X0,m(X1,m(X2,m(X3,ld(X4,m(ld(X3,ld(X2,ld(X1,X0))),X4))))))
+ld(m(rd(X0,m(X1,m(X2,X3))),X3),m(X3,rd(X0,m(X1,m(X2,X3)))))	rd(X0,m(X1,m(X2,m(ld(X3,ld(X2,ld(X1,X0))),X3))))
+ld(m(rd(X0,m(X1,rd(X2,ld(X3,e)))),X2),m(X2,rd(X0,m(X1,rd(X2,ld(X3,e))))))	rd(X0,m(X1,m(X3,m(ld(X2,ld(X3,ld(X1,X0))),X2))))
+ld(m(rd(X0,m(X1,m(X2,X3))),X3),m(X3,rd(X0,m(X1,m(X2,X3)))))	ld(m(rd(X0,m(X1,rd(X3,ld(X2,e)))),X3),m(X3,rd(X0,m(X1,rd(X3,ld(X2,e))))))
