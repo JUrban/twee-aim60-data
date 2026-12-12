@@ -8,6 +8,8 @@ the repo can be pushed in increments.
 The goals are the AIM60k benchmark's problems (51,784 goals from about 150 originals, `problems/tptp/<goal>.p` in the
 AIM60k repo). A goal is named `<original>__goal_<N>`.
 
+**12 Dec 2026 update** (commit 804, 2026-12-12): 51,411 solved goals' proofs in `proofs/`; production's round-5 run log in 5 parts of 100,000 rows; `climbs/` 2,584 files (the climbers' records and rule logs to 12 Dec, logs over 10 MB in `_NN` parts); `realproofs/` 67 archives.
+
 ## Layout
 
 | path | what | format |
