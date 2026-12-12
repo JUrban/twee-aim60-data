@@ -1,0 +1,4 @@
+k(X0,k(X1,X2))	k(X0,k(X2,X1))
+k(X0,k(X1,X2))	k(X1,k(X2,ld(X0,e)))
+k(X0,k(X1,X2))	k(X1,k(ld(X0,e),X2))
+k(X0,k(X1,X2))	k(X1,k(X2,X0))
