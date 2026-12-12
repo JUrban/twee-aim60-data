@@ -1,1 +1,3 @@
+k(ld(l(X0,X1,X2),e),X0)	m(ld(X0,e),X0)
+l(X0,X1,X2)	rd(m(ld(X0,e),X0),r(ld(l(X0,X1,X2),e),X0,ld(X0,e)))
 l(X0,X1,X2)	rd(k(ld(l(X0,X1,X2),e),X0),r(ld(l(X0,X1,X2),e),X0,ld(X0,e)))
