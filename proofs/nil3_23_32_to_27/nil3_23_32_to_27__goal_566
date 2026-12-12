@@ -1,0 +1,3 @@
+m(rd(X0,X1),t(X1,X2))	rd(m(X0,t(X1,X2)),X1)
+k(X0,ld(m(rd(X1,X2),X3),m(X1,X3)))	ld(m(rd(m(X1,t(X2,X0)),X2),X3),m(X1,X3))
+k(X0,ld(m(rd(X1,X2),X3),m(X1,X3)))	ld(m(m(rd(X1,X2),t(X2,X0)),X3),m(X1,X3))
