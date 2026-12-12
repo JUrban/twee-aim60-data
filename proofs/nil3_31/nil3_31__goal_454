@@ -1,0 +1,4 @@
+t(X0,X1)	t(X0,t(X1,X0))
+k(X0,X1)	l(ld(X0,t(X0,X1)),t(X1,X0),X0)
+k(X0,X1)	r(k(X0,X1),X0,X2)
+l(ld(X0,t(X0,t(X1,X0))),t(X1,X0),X0)	r(k(X0,X1),X0,X2)

@@ -1,0 +1,3 @@
+l(t(X0,X1),X2,X3)	t(l(X0,X2,X3),X1)
+k(l(X0,X1,X2),X3)	rd(ld(l(X0,X1,X2),X4),ld(t(l(X0,X1,X2),X3),X4))
+k(l(X0,X1,X2),X3)	rd(ld(l(X0,X1,X2),X4),ld(l(t(X0,X3),X1,X2),X4))
